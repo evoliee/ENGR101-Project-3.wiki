@@ -13,3 +13,8 @@
  Maurice and my (Ella)'s code now work and run Core. We will thus start testing this, while Michael, who has finished completion. Currently, the Completion code does run off the white track, but in a way that it always finds its way back, and going by Maurice, is the same as Arthur's code; since it covers the track, we accept that. We will need to clarify if the current ending (it just runs off after reaching the goal) is OK, or if we have to edit that. Additionally, we will also confirm what exactly the "software writing, testing & documentation (debugging software and committing to git, writing test cases and documenting performance against milestones" entails.
  
  I (Ella) will confirm these questions with the lecturers and forward the answers to the team, particularly Maurice. Harrison will recover, and Michael will take the rest of the week off, as he has worked hard to finish the majority of the code and deserves a break to focus on his other courses.
+
+## Sunday - 07 June (Discord call)
+Maurice and me (Ella) are still not 100% sure about what testing entails, but continue working on trying to figure it out. Meanwhile, we have merged the Core branch (hopefully; GitHub is confusing) to the main code, and will do the same with Completion once we've tested it (goal: Wednesday). Going by our understanding of the Wiki Discussion-thing, we have completed this with the logs and the testing. Michael will start attempting challenge.
+
+Thus, the current tasks are testing, confirming questions with lecturers and the challenge, as well as time logs, which we, unfortunately, have to estimate due to not measuring time during the first week.
