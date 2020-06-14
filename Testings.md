@@ -13,14 +13,14 @@
       <br>Test is ok, however  when the robot reaches the finish line it turns around going back along the course.</td>
   </tr>
   <tr>
-    <td>Running program  with robot starting left of center line</td>
+    <td>Running program  with robot starting left of line</td>
     <td>The robot reaches the finish line</td>
     <td>Test OK: 7th June
     <br>The robot does a 360 spin before finding the line. 
     <br>Test is ok, however  when the robot reaches the finish line it turns around going back along the course.</td>
   </tr>
   <tr>
-    <td>Running program  with robot starting right of center line</td>
+    <td>Running program  with robot starting right of line</td>
     <td>The robot reaches the finish line</td>
     <td>Test OK: 7th June
     <br>The robot does a 360 spin before finding the line. 
