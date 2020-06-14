@@ -7,7 +7,7 @@
     <th>Actual Outcome</th>
   </tr>
   <tr>
-    <td>Running Program from default position (center of line)</td>
+    <td>Running program from default position (center of line)</td>
     <td>The robot reaches the finish line</td>
     <td>Test OK:  7th June
       <br>Test is ok, however  when the robot reaches the finish line it turns around going back along the course.</td>
