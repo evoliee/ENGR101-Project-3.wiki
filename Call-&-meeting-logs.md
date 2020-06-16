@@ -7,7 +7,7 @@
  
  For now, the next tasks are listed above, but predominantly summarise to "test and find any bugs in Core, start Completion and get Windows working". Our next meeting is on Wednesday, 5pm, where we will hopefully all be able to discuss the start of Challenge and have Core submittable! :)
  
- ## Wednesday - 06 June (Discord call)
+ ## Wednesday - 03 June (Discord call)
  Harrison is absent due to health reasons. We all wish him a fast recovery. 
  
  Maurice and my (Ella)'s code now work and run Core. We will thus start testing this, while Michael, who has finished completion. Currently, the Completion code does run off the white track, but in a way that it always finds its way back, and going by Maurice, is the same as Arthur's code; since it covers the track, we accept that. We will need to clarify if the current ending (it just runs off after reaching the goal) is OK, or if we have to edit that. Additionally, we will also confirm what exactly the "software writing, testing & documentation (debugging software and committing to git, writing test cases and documenting performance against milestones" entails.
