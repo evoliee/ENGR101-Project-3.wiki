@@ -7,7 +7,7 @@
     <th>Actual Outcome</th>
   </tr>
   <tr>
-    <td>Running program from default position (center of line)</td>
+    <td>Running program from default position (centre of line)</td>
     <td>The robot reaches the finish line</td>
     <td>Test OK:  7th June
       <br>Test is ok, however  when the robot reaches the finish line it turns around going back along the course.</td>
@@ -45,13 +45,13 @@ The testing of the completion code went well. I ran the program a lot of times a
     <td>Running core/completion code on core map ("0" is entered)</td>
     <td>Core/completion code is run and the robot moves along the maze until it reaches the finish line</td>
     <td>Test OK: 17th June
-      <br>The robot reaches the finish line and then turns around going nack along the course.</td>
+      <br>The robot reaches the finish line and then turns around going back along the course.</td>
   </tr>
   <tr>
     <td>Running core/completion code on completion map ("0" is entered)</td>
     <td>Core/completion code is run and the robot moves along the maze until it reaches the finish line</td>
     <td>Test OK: 17th June
-    <br>The robot reaches the finish line and then turns around going nack along the course
+    <br>The robot reaches the finish line and then turns around going back along the course
     </td>
   </tr>
   <tr>
@@ -66,7 +66,7 @@ The testing of the completion code went well. I ran the program a lot of times a
     <td>Entering a number or character other than 1 or 0 when asked for which code to run</td>
     <td>An error is shown saying "invalid input"</td>
     <td>Test failed: 17th June
-    <br>It runs the challenge code if  a number > 1 is entered, and it runs the competion code if an eroneous letter is entered.
+    <br>It runs the challenge code if  a number > 1 is entered, and it runs the completion code if a letter is entered.
     
 <br>Test OK: 17th June.
 <br> We changed the boolean x to a char so now it functions correctly.
