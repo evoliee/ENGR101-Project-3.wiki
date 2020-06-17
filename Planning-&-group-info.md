@@ -101,6 +101,10 @@ ENGR101 Project 3
     <td>17/06 Sun 5:00</td>
   <td>Challenge code</td>
   </tr>
+  <tr>
+    <td>Submission date</td>
+    <td>Reports</td>
+  </tr>
  </table>
  
  # Harrison's To Do List
@@ -125,6 +129,10 @@ ENGR101 Project 3
   <tr>
     <td>17/06 Wed 5:00</td>
     <td>Help with Challenge</td>
+  </tr>
+  <tr>
+    <td>Submission date</td>
+    <td>Reports</td>
   </tr>
  </table>
  
@@ -160,6 +168,10 @@ ENGR101 Project 3
   <tr>
     <td>17/06 Wed 5:00</td>
     <td>Instructions</td>
+  </tr>
+  <tr>
+    <td>Submission date</td>
+    <td>Reports</td>
   </tr>
  </table>
  
@@ -200,5 +212,9 @@ ENGR101 Project 3
   <tr>
     <td>17/06 Sun 5:00</td>
     <td>Group report notes & move planning
+  </tr>
+  <tr>
+    <td>Submission date</td>
+    <td>Reports</td>
   </tr>
  </table>
