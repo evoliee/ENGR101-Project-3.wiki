@@ -24,3 +24,6 @@ Ella's stuff doesn't work again. She's onto it. :( Harrison continues to recover
 
 ## Sunday - 15th June (Discord call)
 The call had to be delayed due to other things we had to do and happened at 5:50-ish. Challenge proves to be harder; Michael posted the challenge code, so that everybody can have a look at it (particularly Harrison if he feels up to it healthwise) and he could figure out the bugs. Maurice volunteered to write the install instructions, which is why I, Ella, for the sake of readability, moved the plan to its own wiki page. I will begin writing outlines for the team report.
+
+## Wednesday - 17th June (Discord call)
+After fixing a final bug in the afternoon, today's call meant that we merged the already-tested Challenge code to the master branch and thus were done with the code. Now, anything left is up to everyone to write reports! Good luck!
