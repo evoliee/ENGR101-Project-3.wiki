@@ -68,7 +68,8 @@ The testing of the completion code went well. I ran the program a lot of times a
     <td>Test failed: 17th June
     <br>It runs the challenge code if  a number > 1 is entered, and it runs the competion code if an eroneous letter is entered.
     </td>
-<td>Test OK: 17th June.</td>
+<br>Test OK: 17th June.
+<br>
 <br> We changed the boolean x to a char so now it functions correctly.
   </tr>
 </table>
