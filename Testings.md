@@ -76,4 +76,4 @@ The testing of the completion code went well. I ran the program a lot of times a
 
 The testing of the challenge code went well, because initially it passed 3 out of the 4 tests. The robot moves straight between the red lines and makes sharp turns at corners. I ran the code 5 times and each time the robot reached the finish flag, however one problem I encountered was when I entered a character that wasn't either 1 or 0. Entering a character other than 1 or 0 should result in a message saying "invalid input", but instead it runs core/completion if a letter is entered, or challenge if a number other than 1 or 0 is entered.
 
-To fix this we changed the boolean x to a character, and now it displays the error message as intended.
+To fix this we changed the boolean x to a char, and now it displays the error message as intended.
